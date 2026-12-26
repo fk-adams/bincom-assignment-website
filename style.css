@@ -1,14 +1,11 @@
-/* Google Fonts */
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
 
-/* CSS Reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Global Styles */
 :root {
   --background: #102a2a;
   --surface: #1e4141;
@@ -27,7 +24,6 @@ body {
   font-family: "DM Sans", sans-serif;
 }
 
-/* Navigation */
 .navbar {
   width: 100%;
   padding: 24px 8%;
@@ -67,8 +63,6 @@ body {
   color: var(--accent);
 }
 
-
-/* Hero Section */
 .hero {
   min-height: 85vh;
   padding: 80px 8%;
@@ -180,7 +174,6 @@ body {
 
 
 
-/* Mobile Navigation */
 .menu-toggle {
     display: none;
     background: none;
@@ -225,7 +218,6 @@ body {
 }
 
 
-/* About Section */
 .about {
     padding: 100px 8%;
     background: var(--surface);
@@ -315,7 +307,6 @@ body {
     color: var(--muted);
 }
 
-/* About Mobile Responsiveness */
 @media (max-width: 768px) {
     .about {
         padding: 70px 6%;
@@ -336,7 +327,6 @@ body {
 }
 
 
-/* Skills Section */
 .skills {
     padding: 100px 8%;
     background: var(--background);
@@ -395,7 +385,6 @@ body {
     font-size: 12px;
 }
 
-/* Skills Mobile */
 @media (max-width: 768px) {
     .skills {
         padding: 70px 6%;
@@ -411,7 +400,6 @@ body {
 }
 
 
-/* Projects Section */
 .projects {
     padding: 100px 8%;
     background: var(--surface);
@@ -520,7 +508,6 @@ body {
     text-decoration: underline;
 }
 
-/* Projects Mobile */
 @media (max-width: 768px) {
     .projects {
         padding: 70px 6%;
@@ -540,7 +527,6 @@ body {
 }
 
 
-/* Experience Section */
 .experience {
     padding: 100px 8%;
     background: var(--background);
@@ -598,7 +584,6 @@ body {
     }
 }
 
-/* Gallery Section */
 .gallery {
     padding: 100px 8%;
     background: var(--surface);
@@ -643,7 +628,6 @@ body {
 }
 
 
-/* Contact Section */
 .contact {
     padding: 100px 8%;
     text-align: center;
